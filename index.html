@@ -187,14 +187,42 @@
 
     <section class="section section-light" id="contact">
       <div class="container contact-grid">
-        <div><p class="section-kicker">05 / CONTACT</p><h2>Let's work together and <span class="blue-text">make things happen.</span></h2><p class="contact-copy">I'm interested in Virtual Assistant opportunities where I can contribute my organization, customer service, and IT skills while continuing to grow.</p><div class="contact-details"><div><span class="contact-symbol">✉</span><span><small>EMAIL</small><a id="emailDisplay" href="mailto:your.email@example.com">Add your email address</a></span></div><div><span class="contact-symbol">⌘</span><span><small>GITHUB</small><a id="githubDisplay" href="#" target="_blank" rel="noopener">Add your GitHub profile</a></span></div><div><span class="contact-symbol">⌖</span><span><small>LOCATION</small><b>Philippines</b></span></div></div></div>
-        <form class="contact-form" id="contactForm">
-          <h3>Send a message</h3><p>This form opens your email app with your message prepared.</p>
-          <label for="visitorName">Your name</label><input id="visitorName" name="name" type="text" placeholder="Enter your name" required>
-          <label for="visitorEmail">Your email</label><input id="visitorEmail" name="email" type="email" placeholder="you@example.com" required>
-          <label for="visitorMessage">How can I help?</label><textarea id="visitorMessage" name="message" rows="4" placeholder="Write your message..." required></textarea>
-          <button class="button button-primary form-button" type="submit">Prepare email <span>↗</span></button>
-        </form>
+        <div><p class="section-kicker">05 / CONTACT</p><h2>Let's work together and <span class="blue-text">make things happen.</span></h2><p class="contact-copy">I'm interested in Virtual Assistant opportunities where I can contribute my organization, customer service, and IT skills while continuing to grow.</p><div class="contact-details"><div><span class="contact-symbol">✉</span><span><small>EMAIL</small><a id="emailDisplay" href="mailto:your.email@example.com">Add your email address</a></span></div><div><span class="contact-symbol">⌘</span><span><small>GITHUB</small><a id="githubDisplay" href="#" target="_blank" rel="noopener">Add your GitHub profile</a></span></div><div><span class="contact-symbol">⌖</span><span><small>LOCATION</small><b>Philippines</b></span></div></div></div>  
+<form class="contact-form" id="contact-form">
+  <h3>Send a message</h3>
+  <p>Your inquiry will be sent directly to my portfolio inbox.</p>
+
+  <label for="visitorName">Your name</label>
+  <input
+    id="visitorName"
+    name="name"
+    type="text"
+    placeholder="Enter your name"
+    required
+  >
+
+  <label for="visitorEmail">Your email</label>
+  <input
+    id="visitorEmail"
+    name="email"
+    type="email"
+    placeholder="you@example.com"
+    required
+  >
+
+  <label for="visitorMessage">How can I help?</label>
+  <textarea
+    id="visitorMessage"
+    name="message"
+    rows="4"
+    placeholder="Write your message..."
+    required
+  ></textarea>
+
+  <button class="button button-primary form-button" type="submit">
+    Send ↗
+  </button>
+</form>
       </div>
     </section>
   </main>
